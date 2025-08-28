@@ -1,0 +1,1028 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+@import url("https://fonts.googleapis.com/css?family=Praise:400|Pridi:400|Purple+Purse:400|Quattrocento:700,400|Quantico:400");
+* {
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0px;
+  height: 100%;
+  overflow-x: hidden;
+}
+/* a blue color as a generic focus style */
+button:focus-visible {
+  outline: 2px solid #4a90e2 !important;
+  outline: -webkit-focus-ring-color auto 5px !important;
+}
+a {
+  text-decoration: none;
+}
+
+.desktop {
+  background-color: #4c4c4c;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.desktop .div {
+  background-color: #4c4c4c;
+  width: 100%;
+  max-width: 1440px;
+  height: 3198px;
+  position: relative;
+}
+
+.desktop .group {
+  position: absolute;
+  width: 1402px;
+  height: 77px;
+  top: 23px;
+  left: 21px;
+}
+
+.desktop .overlap {
+  position: relative;
+  width: 1398px;
+  height: 77px;
+}
+
+.desktop .rectangle {
+  position: absolute;
+  width: 1398px;
+  height: 72px;
+  top: 3px;
+  left: 0;
+  background-color: #000000;
+  border-radius: 20px;
+}
+
+.desktop .text-wrapper {
+  position: absolute;
+  top: 0;
+  left: 24px;
+  font-family: "Praise", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 64px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .overlap-group-wrapper {
+  position: absolute;
+  width: 99px;
+  height: 32px;
+  top: 26px;
+  left: 773px;
+}
+
+.desktop .overlap-group {
+  position: relative;
+  width: 97px;
+  height: 32px;
+}
+
+.desktop .rectangle-2 {
+  position: absolute;
+  width: 97px;
+  height: 27px;
+  top: 0;
+  left: 0;
+  background-color: #ffffff;
+  border-radius: 10px;
+}
+
+.desktop .text-wrapper-2 {
+  position: absolute;
+  width: 78px;
+  top: 0;
+  left: 13px;
+  font-family: "Pridi", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .overlap-wrapper {
+  position: absolute;
+  width: 99px;
+  height: 32px;
+  top: 26px;
+  left: 1085px;
+}
+
+.desktop .text-wrapper-3 {
+  position: absolute;
+  width: 48px;
+  top: 0;
+  left: 30px;
+  font-family: "Pridi", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .div-wrapper {
+  position: absolute;
+  width: 99px;
+  height: 32px;
+  top: 26px;
+  left: 981px;
+}
+
+.desktop .overlap-2 {
+  position: relative;
+  height: 32px;
+}
+
+.desktop .group-2 {
+  position: absolute;
+  width: 99px;
+  height: 32px;
+  top: 0;
+  left: 0;
+}
+
+.desktop .text-wrapper-4 {
+  position: absolute;
+  width: 54px;
+  top: 0;
+  left: 25px;
+  font-family: "Pridi", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group-3 {
+  position: absolute;
+  width: 99px;
+  height: 32px;
+  top: 26px;
+  left: 877px;
+}
+
+.desktop .text-wrapper-5 {
+  position: absolute;
+  width: 53px;
+  top: 0;
+  left: 25px;
+  font-family: "Pridi", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .rectangle-3 {
+  position: absolute;
+  width: 184px;
+  height: 27px;
+  top: 25px;
+  left: 1190px;
+  background-color: #ff5f02;
+  border-radius: 10px;
+}
+
+.desktop .text-wrapper-6 {
+  position: absolute;
+  top: 26px;
+  left: 1235px;
+  font-family: "Pridi", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group-4 {
+  position: absolute;
+  width: 1399px;
+  height: 511px;
+  top: 111px;
+  left: 25px;
+}
+
+.desktop .overlap-3 {
+  position: relative;
+  width: 1391px;
+  height: 511px;
+  border-radius: 20px;
+  background-image: url(https://c.animaapp.com/mev8wm94dEbYyp/img/rectangle-15.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.desktop .text-wrapper-7 {
+  position: absolute;
+  top: 161px;
+  left: 213px;
+  font-family: "Purple Purse", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .FASHION {
+  position: absolute;
+  top: 101px;
+  left: 68px;
+  font-family: "Purple Purse", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .explore-independent {
+  top: 337px;
+  left: 826px;
+  font-family: "Purple Purse", Helvetica;
+  font-size: 24px;
+  position: absolute;
+  font-weight: 400;
+  color: #ffffff;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .overlap-group-2 {
+  position: absolute;
+  width: 129px;
+  height: 24px;
+  top: 415px;
+  left: 832px;
+  background-color: #f9f9f9;
+  border-radius: 5px;
+}
+
+.desktop .text-wrapper-8 {
+  position: absolute;
+  top: 5px;
+  left: 13px;
+  font-family: "Purple Purse", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .img {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  top: 4px;
+  left: 102px;
+  object-fit: cover;
+}
+
+.desktop .group-wrapper {
+  position: absolute;
+  width: 300px;
+  height: 140px;
+  top: 648px;
+  left: 28px;
+  background-color: #000000c7;
+  border-radius: 20px;
+}
+
+.desktop .group-5 {
+  position: relative;
+  width: 251px;
+  height: 106px;
+  top: 17px;
+  left: 26px;
+}
+
+.desktop .text-wrapper-9 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-family: "Quattrocento", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .p {
+  position: absolute;
+  width: 247px;
+  top: 29px;
+  left: 0;
+  font-family: "Quantico", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 13px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group-6 {
+  position: absolute;
+  width: 98px;
+  height: 21px;
+  top: 85px;
+  left: 0;
+}
+
+.desktop .text-wrapper-10 {
+  position: absolute;
+  top: 1px;
+  left: 30px;
+  font-family: "Quantico", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 13px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .img-2 {
+  position: absolute;
+  width: 21px;
+  height: 21px;
+  top: 0;
+  left: 0;
+  object-fit: cover;
+}
+
+.desktop .overlap-4 {
+  position: absolute;
+  width: 300px;
+  height: 140px;
+  top: 648px;
+  left: 391px;
+  background-color: #000000c7;
+  border-radius: 20px;
+}
+
+.desktop .group-7 {
+  position: relative;
+  width: 251px;
+  height: 106px;
+  top: 14px;
+  left: 26px;
+}
+
+.desktop .overlap-5 {
+  position: absolute;
+  width: 300px;
+  height: 140px;
+  top: 648px;
+  left: 754px;
+  background-color: #000000c7;
+  border-radius: 20px;
+}
+
+.desktop .overlap-6 {
+  position: absolute;
+  width: 300px;
+  height: 140px;
+  top: 648px;
+  left: 1114px;
+  background-color: #000000c7;
+  border-radius: 20px;
+}
+
+.desktop .group-8 {
+  position: absolute;
+  width: 1391px;
+  height: 106px;
+  top: 831px;
+  left: 25px;
+  background-color: #ffffff;
+  border-radius: 20px;
+}
+
+.desktop .group-9 {
+  position: absolute;
+  width: 63px;
+  height: 55px;
+  top: 25px;
+  left: 110px;
+}
+
+.desktop .text-wrapper-11 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-family: "Quattrocento", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-12 {
+  left: 1px;
+  position: absolute;
+  top: 28px;
+  font-family: "Quattrocento", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .group-10 {
+  position: absolute;
+  width: 73px;
+  height: 55px;
+  top: 25px;
+  left: 481px;
+}
+
+.desktop .text-wrapper-13 {
+  left: 8px;
+  position: absolute;
+  top: 28px;
+  font-family: "Quattrocento", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .group-11 {
+  position: absolute;
+  width: 119px;
+  height: 55px;
+  top: 25px;
+  left: 836px;
+}
+
+.desktop .text-wrapper-14 {
+  position: absolute;
+  top: 28px;
+  left: 33px;
+  font-family: "Quattrocento", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .line {
+  width: 1px;
+  height: 66px;
+  top: 20px;
+  left: 334px;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .line-2 {
+  width: 1px;
+  height: 66px;
+  top: 20px;
+  left: 1061px;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .line-3 {
+  width: 1px;
+  height: 66px;
+  top: 20px;
+  left: 696px;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .group-12 {
+  position: absolute;
+  width: 64px;
+  height: 55px;
+  top: 25px;
+  left: 1211px;
+}
+
+.desktop .text-wrapper-15 {
+  left: 11px;
+  position: absolute;
+  top: 28px;
+  font-family: "Quattrocento", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .group-13 {
+  position: absolute;
+  width: 1362px;
+  height: 531px;
+  top: 1576px;
+  left: 33px;
+}
+
+.desktop .rectangle-4 {
+  position: absolute;
+  width: 387px;
+  height: 530px;
+  top: 1px;
+  left: 0;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.desktop .text-wrapper-16 {
+  position: absolute;
+  top: 0;
+  left: 702px;
+  font-family: "Purple Purse", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .rectangle-5 {
+  position: absolute;
+  width: 272px;
+  height: 260px;
+  top: 1px;
+  left: 404px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.desktop .rectangle-6 {
+  position: absolute;
+  width: 129px;
+  height: 240px;
+  top: 285px;
+  left: 401px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.desktop .rectangle-7 {
+  position: absolute;
+  width: 129px;
+  height: 240px;
+  top: 285px;
+  left: 547px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.desktop .group-14 {
+  position: absolute;
+  width: 662px;
+  height: 179px;
+  top: 55px;
+  left: 702px;
+}
+
+.desktop .text-wrapper-17 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-family: "Quattrocento", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-18 {
+  position: absolute;
+  width: 658px;
+  top: 46px;
+  left: 0;
+  font-family: "Quattrocento", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group-15 {
+  position: absolute;
+  width: 87px;
+  height: 21px;
+  top: 158px;
+  left: 0;
+}
+
+.desktop .group-16 {
+  position: absolute;
+  width: 662px;
+  height: 179px;
+  top: 331px;
+  left: 702px;
+}
+
+.desktop .line-4 {
+  width: 658px;
+  height: 1px;
+  top: 276px;
+  left: 702px;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .overlap-7 {
+  position: absolute;
+  width: 1381px;
+  height: 588px;
+  top: 2152px;
+  left: 33px;
+  background-color: #000000c7;
+  border-radius: 20px;
+}
+
+.desktop .rectangle-8 {
+  position: absolute;
+  width: 652px;
+  height: 280px;
+  top: 31px;
+  left: 24px;
+}
+
+.desktop .rectangle-9 {
+  position: absolute;
+  width: 652px;
+  height: 280px;
+  top: 31px;
+  left: 705px;
+}
+
+.desktop .group-17 {
+  position: absolute;
+  width: 616px;
+  height: 179px;
+  top: 356px;
+  left: 34px;
+}
+
+.desktop .text-wrapper-19 {
+  position: absolute;
+  width: 612px;
+  top: 46px;
+  left: 0;
+  font-family: "Quattrocento", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group-18 {
+  position: absolute;
+  width: 629px;
+  height: 179px;
+  top: 356px;
+  left: 732px;
+}
+
+.desktop .text-wrapper-20 {
+  position: absolute;
+  width: 625px;
+  top: 46px;
+  left: 0;
+  font-family: "Quattrocento", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .line-5 {
+  width: 1px;
+  height: 154px;
+  top: 360px;
+  left: 687px;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .overlap-8 {
+  position: absolute;
+  width: 100vw;
+  height: 368px;
+  top: 2774px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #000000c7;
+}
+
+.desktop .group-19 {
+  position: absolute;
+  width: 201px;
+  height: 179px;
+  top: 72px;
+  left: 53px;
+}
+
+.desktop .text-wrapper-21 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-family: "Quattrocento", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .crafting-timeless {
+  position: absolute;
+  width: 197px;
+  top: 35px;
+  left: 0;
+  font-family: "Quattrocento", Helvetica;
+  font-weight: 400;
+  color: transparent;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .span {
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.desktop .text-wrapper-22 {
+  color: #ff5f02;
+}
+
+.desktop .group-20 {
+  position: absolute;
+  width: 201px;
+  height: 125px;
+  top: 72px;
+  left: 289px;
+}
+
+.desktop .text-wrapper-23 {
+  position: absolute;
+  width: 197px;
+  top: 35px;
+  left: 0;
+  font-family: "Quattrocento", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .group-21 {
+  position: absolute;
+  width: 157px;
+  height: 53px;
+  top: 211px;
+  left: 279px;
+}
+
+.desktop .img-3 {
+  top: 3px;
+  left: 54px;
+  position: absolute;
+  width: 49px;
+  height: 50px;
+  object-fit: cover;
+}
+
+.desktop .img-4 {
+  top: 0;
+  left: 108px;
+  position: absolute;
+  width: 49px;
+  height: 50px;
+  object-fit: cover;
+}
+
+.desktop .img-5 {
+  top: 1px;
+  left: 0;
+  position: absolute;
+  width: 49px;
+  height: 50px;
+  object-fit: cover;
+}
+
+.desktop .group-22 {
+  position: absolute;
+  width: 201px;
+  height: 107px;
+  top: 72px;
+  left: 559px;
+}
+
+.desktop .overlap-9 {
+  position: absolute;
+  width: 502px;
+  height: 55px;
+  top: 72px;
+  left: 823px;
+  background-color: #d9d9d9;
+  border-radius: 15px;
+}
+
+.desktop .text-wrapper-24 {
+  position: absolute;
+  top: 18px;
+  left: 39px;
+  font-family: "Quattrocento", Helvetica;
+  font-weight: 700;
+  color: #4c4c4c;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-25 {
+  position: absolute;
+  top: 144px;
+  left: 850px;
+  font-family: "Praise", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 64px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-26 {
+  position: absolute;
+  top: 163px;
+  left: 984px;
+  font-family: "Praise", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 40px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .img-6 {
+  position: absolute;
+  width: 65px;
+  height: 65px;
+  top: 67px;
+  left: 1328px;
+  object-fit: cover;
+}
+
+.desktop .text-wrapper-27 {
+  position: absolute;
+  top: 3149px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "Pridi", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .group-23 {
+  position: absolute;
+  width: 1396px;
+  height: 530px;
+  top: 992px;
+  left: 28px;
+}
+
+.desktop .overlap-10 {
+  position: absolute;
+  width: 809px;
+  height: 530px;
+  top: 0;
+  left: 0;
+  background-color: #000000c7;
+  border-radius: 20px;
+}
+
+.desktop .text-wrapper-28 {
+  position: absolute;
+  top: 41px;
+  left: 32px;
+  font-family: "Quattrocento", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.desktop .text-wrapper-29 {
+  position: absolute;
+  top: 72px;
+  left: 31px;
+  font-family: "Purple Purse", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-30 {
+  position: absolute;
+  width: 749px;
+  top: 154px;
+  left: 31px;
+  font-family: "Quattrocento", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .text-wrapper-31 {
+  position: absolute;
+  width: 751px;
+  top: 332px;
+  left: 32px;
+  font-family: "Quattrocento", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.desktop .line-6 {
+  width: 422px;
+  height: 1px;
+  top: 286px;
+  left: 195px;
+  position: absolute;
+  object-fit: cover;
+}
+
+.desktop .rectangle-10 {
+  position: absolute;
+  width: 389px;
+  height: 528px;
+  top: 0;
+  left: 999px;
+}
+
+.desktop .rectangle-11 {
+  position: absolute;
+  width: 125px;
+  height: 260px;
+  top: 270px;
+  left: 848px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.desktop .rectangle-12 {
+  position: absolute;
+  width: 125px;
+  height: 260px;
+  top: 0;
+  left: 844px;
+  border-radius: 20px;
+  object-fit: cover;
+}
